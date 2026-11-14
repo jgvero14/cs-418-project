@@ -1,0 +1,4 @@
+# For MacOS/OSX
+.DS_Store
+.venv/
+.venv/
